@@ -1,0 +1,25 @@
+{
+    "id": "privacybored",
+    "name": "privacybored",
+    "version": "1.0.0",
+    "author": "mlzog",
+    "license": "BSD Zero Clause License",
+    "description": "GDPR-oriented privacy and cookie section: controller/DPO details, consent-gated analytics and marketing tags, generated privacy and cookie pages, and a consent banner.",
+    "core": ">=1.0.0",
+    "php": ">=8.1",
+    "bootstrap": "privacybored.php",
+    "files": [
+        "LICENSE",
+        "privacybored.php",
+        "includes/helpers.php",
+        "includes/pages.php",
+        "views/admin.php",
+        "views/privacy.php",
+        "views/cookies.php",
+        "views/banner.php",
+        "assets/privacybored.css",
+        "assets/privacybored.js",
+        "lang/en.json",
+        "lang/it.json"
+    ]
+}
