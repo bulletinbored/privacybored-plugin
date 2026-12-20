@@ -1,7 +1,7 @@
 {
     "id": "privacybored",
     "name": "privacybored",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author": "mlzog",
     "license": "BSD Zero Clause License",
     "description": "GDPR-oriented privacy and cookie section: controller/DPO details, consent-gated analytics and marketing tags, generated privacy and cookie pages, and a consent banner.",

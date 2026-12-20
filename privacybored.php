@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: PrivacyBored
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: mlzog
  * License: BSD Zero Clause License
  * Description: GDPR-oriented privacy and cookie section: controller/DPO details, consent-gated analytics and marketing tags, generated privacy and cookie pages, and a consent banner.

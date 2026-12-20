@@ -5,7 +5,7 @@
  */
 
 if (!defined('PRIVACYBORED_VERSION')) {
-    define('PRIVACYBORED_VERSION', '1.0.0');
+    define('PRIVACYBORED_VERSION', '1.0.1');
 }
 
 function privacybored_plugin_manager(): ?object
